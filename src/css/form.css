@@ -1,0 +1,31 @@
+.form-wrapper {
+    margin-top: .5rem;
+    width: 100%;
+    min-height: 450px;
+    height: 500px;
+    padding: 0 2rem;
+    padding-right: 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-navigation {
+    display:  flex;
+    flex-direction: row;
+    background-color: var(--grey);
+    justify-content: space-between;
+    padding: .3rem 5rem;
+    border-radius: 10px 10px 0 0;
+}
+
+.form-navigation-child {
+    display: flex;
+    flex-direction: row;
+}
+
+.form-isform {
+    display: flex;
+    flex-direction: row;
+    max-width: 100%;
+    min-width: 100%;
+}

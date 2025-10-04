@@ -1,0 +1,11 @@
+.markdown-wrapper {
+    background-color: red;
+    max-height: 100%;
+    flex: 100%;
+    overflow:auto;
+    white-space: nowrap;
+}
+
+.markdown-wrapper * {
+    white-space: wrap;
+}

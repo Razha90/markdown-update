@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700&display=swap');
+
+*, *::after, *::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --fonts:'Mulish', sans-serif;
+  --red: #E55604;
+  --blue: #26577C;
+  --yelow: #EBE4D1;
+  --grey: #B4B4B3;
+  --black: #272829;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--yelow);
+}
+
+@media screen and (max-width: 433px) {
+  html {
+    font-size: 12px;
+  }
+}
+
+.example textarea{
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}

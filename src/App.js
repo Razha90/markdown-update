@@ -1,23 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import "./css/App.css";
+import Header from "./elemets/header";
+import Form from "./elemets/form";
+import { useEffect, useRef, useState } from "react";
+import autosize from "autosize";
 
 function App() {
+  const [mark , setMark] = useState("");
+  const textareaRef = useRef(null);
+
+  useEffect(() => {
+    // Panggil autosize pada elemen textarea yang ingin Anda auto-expand
+    if (textareaRef.current) {
+      autosize(textareaRef.current);
+    }
+  }, []);
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <Form text={mark} setText={setMark}/>
+      <div className="example">
+      <textarea ref={textareaRef} placeholder="Tulis sesuatu..." />
+      </div>
     </div>
   );
 }
